@@ -7,7 +7,7 @@ A short reference for everyday Git commands.
 | Command | Description |
 | --- | --- |
 | `git status` | Show the state of the working directory |
-| `git add <file>` | Stage changes for the next commmit |
+| `git add <file>` | Stage changes for the next commit |
 | `git commit -m "message"` | Record staged changes |
 | `git push` | Upload local commits to the remote |
 | `git pull` | Fetch and merge remote changes |
@@ -19,6 +19,7 @@ A short reference for everyday Git commands.
 | `git branch` | List local branches |
 | `git checkout -b <name>` | Create and switch to a new branch |
 | `git merge <name>` | Merge a branch into the current one |
+| `git branch -d <name>` | Delete a local branch |
 
 ## License
 
